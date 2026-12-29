@@ -32,7 +32,7 @@ Interchouette ITC is a Dutch freelance software studio with a Rust-first bias: W
 | **Systems and security** | [InterFire](https://github.com/Interchouette-ITC/InterFire), a Linux-first Rust application firewall · [kms-secp256k1-api](https://github.com/Interchouette-ITC/kms-secp256k1-api), custodial AWS KMS secp256k1 signing |
 | **Casper tooling** | [casper-rust-wasm-sdk](https://github.com/Interchouette-ITC/casper-rust-wasm-sdk) · [ceps-rust-ts-client](https://github.com/Interchouette-ITC/ceps-rust-ts-client) · [ceps-rust-api](https://github.com/Interchouette-ITC/ceps-rust-api) · [casper-deployer](https://github.com/Interchouette-ITC/casper-deployer) · [casper-nctl-2-docker](https://github.com/Interchouette-ITC/casper-nctl-2-docker) |
 | **Websites** | [pavelilava](https://github.com/Interchouette-ITC/pavelilava), portfolio, showroom and commission site for artist Pavel Ilava ([pavelilava.devs.surf](https://pavelilava.devs.surf)) |
-| **Markets** | [OpenTrading](https://github.com/Interchouette-ITC/OpenTrading), a multi-exchange trading workstation ([open-trading.ai](https://open-trading.ai)) · [tvscreener-rs](https://github.com/Interchouette-ITC/tvscreener-rs), an unofficial Rust TradingView Screener client |
+| **Markets** | [OpenTrading](https://github.com/open-trading-ai/OpenTrading), a multi-exchange trading workstation ([open-trading.ai](https://open-trading.ai)) |
 
 More on [rust.contact](https://rust.contact), our home for Rust products and tools, and on [Docker Hub](https://hub.docker.com/u/interchouette).
 
